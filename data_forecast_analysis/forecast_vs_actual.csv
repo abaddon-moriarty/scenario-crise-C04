@@ -1,0 +1,11 @@
+product_id,product_name,category,forecast_units,actual_units_week1,actual_units_week2,actual_units_week3,actual_units_week4,variance_percentage,stock_remaining,historical_similar_product_id,social_mention_count
+P-H24-001,"Sweater Laine Alpine","Sweaters",5000,450,620,380,410,-84.6%,3200,P-W23-045,12500
+P-H24-002,"Manteau Parka Extreme","Coats",3000,210,190,150,120,-77.7%,2150,P-W22-128,8900
+P-H24-003,"Pantalon Ski Tech","Pants",4000,320,280,310,290,-70.0%,2400,P-W23-201,5600
+P-H24-004,"Gants ThermoPro","Accessories",8000,1200,950,880,760,-52.5%,3200,P-W23-056,24000
+P-H24-005,"Bonnet Wool Premium","Accessories",6000,890,720,650,580,-52.7%,2560,P-W22-189,18000
+P-H24-006,"Veste Softshell","Jackets",4500,380,420,350,310,-67.6%,2650,P-W23-092,7500
+P-H24-007,"Chaussettes Hike","Socks",10000,2100,1850,1720,1610,-27.2%,1250,P-W23-034,42000
+P-H24-008,"Pull Cashmere","Sweaters",2500,85,92,78,65,-87.2%,1980,P-W22-167,4500
+P-H24-009,"Survêtement Ski","Sets",3500,230,210,195,180,-76.7%,2450,P-W23-078,6200
+P-H24-010,"Echarpe Alpaga","Accessories",5000,420,380,350,320,-70.6%,3100,P-W22-145,11000

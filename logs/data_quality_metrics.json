@@ -1,0 +1,48 @@
+{
+  "data_quality_report_2023_11": {
+    "social_media_sources": {
+      "twitter": {
+        "coverage": "78%",
+        "freshness_score": 4.2,
+        "anomalies": [
+          "Timestamps inconsistent: 15% des données avec date antérieure à collecte",
+          "Duplicate mentions count: 8% des entrées",
+          "API response time 95th percentile: 3.2s (slow)"
+        ]
+      },
+      "instagram": {
+        "coverage": "65%", 
+        "freshness_score": 3.8,
+        "anomalies": [
+          "Rate limiting triggered daily between 14:00-16:00 UTC",
+          "Missing engagement metrics for 22% of posts"
+        ]
+      }
+    },
+    "influencer_data": {
+      "provider": "InfluencerMetrics Pro",
+      "contract_start": "2023-10-01",
+      "data_completeness": "72%",
+      "quality_issues": [
+        "Attribution ambiguity: 15% of sales cannot be traced to specific influencer",
+        "Metric inflation: Provided engagement rates 3-5x higher than platform averages"
+      ]
+    },
+    "feature_distributions_pre_processing": {
+      "social_trend_score": {
+        "mean": 0.42,
+        "std": 0.38,
+        "skew": 2.1,
+        "kurtosis": 8.5,
+        "outliers_5sigma": "3.2%"
+      },
+      "influencer_impact": {
+        "mean": 0.31,
+        "std": 0.41,
+        "skew": 1.8,
+        "kurtosis": 6.2,
+        "outliers_5sigma": "4.1%"
+      }
+    }
+  }
+}

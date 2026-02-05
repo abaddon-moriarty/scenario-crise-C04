@@ -1,0 +1,26 @@
+{
+  "campaigns_impacting_winter_2024": [
+    {
+      "name": "Influenceur Mega-Campaign",
+      "influencer": "@FashionInfluencerFR",
+      "reach": "2.1M followers",
+      "cost": "€150,000",
+      "metrics_provided": {
+        "likes": "125,000",
+        "comments": "8,400",
+        "shares": "3,200",
+        "estimated_sales": "5,000 units"  // SUREXTIMÉ PAR L'AGENCE
+      },
+      "actual_sales_traceable": "420 units"  // RÉALITÉ
+    },
+    {
+      "name": "Viral TikTok Challenge",
+      "hashtag": "#WinterStyleChallenge",
+      "participations": "45,000",
+      "cost": "€80,000",
+      "expected_viral_coefficient": "3.5",
+      "actual_viral_coefficient": "0.8"
+    }
+  ],
+  "key_insight": "Les métriques d'engagement (likes, shares) ne se traduisent PAS en ventes pour cette collection. Notre modèle a appris la mauvaise corrélation."
+}

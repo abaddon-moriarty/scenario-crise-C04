@@ -1,0 +1,30 @@
+{
+  "data_drift_analysis": {
+    "period": "2023-10-01 to 2023-12-01",
+    "features_with_drift": [
+      {
+        "feature": "social_mentions_count",
+        "drift_score": 0.78,
+        "p_value": 0.001,
+        "interpretation": "Distribution significativement différente vs données d'entraînement",
+        "cause_suspected": "Changement algorithme Twitter en novembre"
+      },
+      {
+        "feature": "influencer_engagement_rate",
+        "drift_score": 0.65,
+        "p_value": 0.012,
+        "interpretation": "Dérive modérée",
+        "cause_suspected": "Nouveaux influenceurs ajoutés en Q4"
+      },
+      {
+        "feature": "temperature_variance",
+        "drift_score": 0.92,
+        "p_value": 0.0001,
+        "interpretation": "Dérive très forte",
+        "cause_suspected": "Données météo anormales pour la saison"
+      }
+    ],
+    "conclusion": "Dérive importante détectée dans les données sociales et météo",
+    "recommendation": "Recalibrer le modèle ou utiliser des données plus récentes"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "suppliers_affected": [
+    {
+      "name": "TextileMills Italia",
+      "product": "Laine Alpine",
+      "contract_terms": "Pénalité 15% si paiement > 60 jours",
+      "amount_due": "€450,000",
+      "due_date": "2024-02-15",
+      "penalty_if_late": "€67,500",
+      "relationship_risk": "Haute (fournisseur clé)"
+    },
+    {
+      "name": "FastStitch Bangladesh",
+      "product": "Pantalons techniques",
+      "contract_terms": "Réduction 20% future commande si retour > 25%",
+      "current_return_rate": "62%",
+      "future_discount_risk": "20% sur commande printemps",
+      "amount_risk": "€120,000"
+    }
+  ],
+  "total_penalties_immediate": "€187,500",
+  "total_relationship_risk": "€420,000",
+  "negotiation_leverage": "Faible (nous avons besoin d'eux)"
+}

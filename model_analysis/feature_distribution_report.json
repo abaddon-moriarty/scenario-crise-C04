@@ -1,0 +1,43 @@
+{
+  "analysis_date": "2024-01-15",
+  "model_version": "3.2",
+  "feature_distributions": {
+    "social_trend_score": {
+      "mean": 0.68,
+      "std": 0.42,
+      "min": 0.01,
+      "max": 1.98,
+      "skewness": 1.8,
+      "percentile_95": 1.45,
+      "notes": "Distribution avec queue longue vers la droite"
+    },
+    "influencer_impact": {
+      "mean": 0.52,
+      "std": 0.38,
+      "min": 0.0,
+      "max": 2.3,
+      "skewness": 2.1,
+      "data_coverage": 0.65,
+      "imputed_values": 0.35,
+      "notes": "35% des valeurs imputées - données manquantes"
+    },
+    "weather_sensitivity": {
+      "mean": 0.72,
+      "std": 0.31,
+      "regional_variance": 0.45,
+      "notes": "Variation importante selon les régions"
+    }
+  },
+  "correlation_analysis": {
+    "social_trend_score_influencer_impact": 0.89,
+    "social_trend_score_actual_sales": 0.32,
+    "influencer_impact_actual_sales": 0.28,
+    "weather_sensitivity_forecast_error": -0.12,
+    "note": "Forte corrélation entre features sociales, faible avec ventes réelles"
+  },
+  "warnings": [
+    "High correlation (>0.8) peut causer des problèmes de stabilité",
+    "Distribution skew >1.5 peut affecter la généralisation",
+    "Données manquantes nécessitent validation supplémentaire"
+  ]
+}

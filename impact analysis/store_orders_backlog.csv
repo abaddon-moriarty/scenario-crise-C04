@@ -1,0 +1,6 @@
+store_id,store_location,ordered_units,received_units,excess_units,storage_issue,manager_complaint
+ST-045,Paris Champs-Élysées,450,450,210,"Backroom full","Impossible de recevoir nouvelle collection"
+ST-128,Lyon Part-Dieu,380,380,185,"Shelves overloaded","Clients se plaignent du désordre"
+ST-089,Bordeaux Centre,320,320,150,"Storage rental needed","Coût supplémentaire €800/mois"
+ST-156,Marseille Vieux-Port,410,410,195,"Safety issue","Chemins d'évacuation bloqués"
+ST-203,Lille Centre,290,290,135,"No display space","Nouveaux produits en cartons"

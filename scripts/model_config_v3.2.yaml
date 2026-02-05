@@ -1,0 +1,31 @@
+model:
+  version: "3.2"
+  algorithm: "gradient_boosting"
+  
+features:
+  weights:
+    historical_sales: 0.15
+    price_elasticity: 0.12
+    competitor_pricing: 0.10
+    social_trend_score: 0.25
+    influencer_impact: 0.18
+    weather_sensitivity: 0.20
+  
+  thresholds:
+    minimum_data_freshness_hours: 48
+    maximum_feature_correlation: 0.8
+    
+training:
+  n_estimators: 150
+  learning_rate: 0.1
+  max_depth: 6
+  validation_split: 0.2
+  
+deployment:
+  date: "2023-10-28"
+  rollback_version: "2.0"
+  monitoring_interval_minutes: 60
+  
+# Note ajoutée manuellement :
+# "Augmenter weather_sensitivity à 3.0 pour hiver froid prévu"
+# "Déploiement accéléré pour campagne marketing"

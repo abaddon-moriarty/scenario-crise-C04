@@ -1,0 +1,37 @@
+{
+  "warehouse_status": {
+    "warehouse_paris": {
+      "capacity": "85%",
+      "overflow": true,
+      "products_stuck": ["P-H24-001", "P-H24-002", "P-H24-008"],
+      "storage_cost_extra": "€45,000/mois",
+      "temperature_anomaly_nov": "+3.2°C vs moyenne",
+      "logistics_delay": "5 jours (grève transport)"
+    },
+    "warehouse_lyon": {
+      "capacity": "92%",
+      "overflow": true,
+      "products_stuck": ["P-H24-003", "P-H24-006", "P-H24-009"],
+      "storage_cost_extra": "€38,000/mois",
+      "inventory_system_upgrade": "En cours - données partielles",
+      "product_damage_rate": "2.3% (vs 0.8% normal)"
+    },
+    "warehouse_bordeaux": {
+      "capacity": "78%",
+      "overflow": false,
+      "products_stuck": ["P-H24-004", "P-H24-005"],
+      "storage_cost_extra": "€12,000/mois",
+      "success_story": "Produits P-H24-007 (chaussettes) bien vendus ici"
+    }
+  },
+  "store_backrooms": {
+    "stores_affected": "112 sur 150",
+    "average_excess_stock": "45 unités/magasin",
+    "storage_issues": "68 magasins signalent des problèmes"
+  },
+  "financial_implications": {
+    "storage_costs_extra": "€95,000/mois",
+    "opportunity_cost": "€350,000 (espace perdu pour nouvelles collections)",
+    "obsolescence_risk": "Haute (saisonniers)"
+  }
+}

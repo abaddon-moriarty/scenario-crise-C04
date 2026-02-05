@@ -1,0 +1,7 @@
+timestamp,api_endpoint,response_code,data_points_returned,cost_euros,user
+2023-11-27 14:30:22,api.twitter.com/v2/tweets/search,200,12500,45.20,ds_system
+2023-11-27 14:32:10,api.instagram.com/graph,429,0,0.00,ds_system
+2023-11-27 14:35:45,influencer.api.partner.com/v3,200,850,120.50,marketing_system
+2023-11-27 14:40:18,weather.api.provider.com,200,3200,12.75,ds_system
+2023-11-27 14:45:30,competitor.api.scraper.com,503,0,8.90,ds_system
+2023-11-27 14:50:22,social.trends.provider.com,200,4500,67.30,ds_system

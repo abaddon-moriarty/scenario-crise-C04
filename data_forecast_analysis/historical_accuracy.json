@@ -1,0 +1,50 @@
+{
+  "model_performance_history": {
+    "ForecastAI_v1.0": {
+      "period": "Q1-Q2 2022",
+      "mape": "12.3%",
+      "bias": "+2.1%",
+      "note": "Bon départ, légère surestimation"
+    },
+    "ForecastAI_v1.5": {
+      "period": "Q3-Q4 2022", 
+      "mape": "10.8%",
+      "bias": "+1.5%",
+      "note": "Amélioration continue"
+    },
+    "ForecastAI_v2.0": {
+      "period": "Q1-Q2 2023",
+      "mape": "9.2%",
+      "bias": "+0.8%",
+      "note": "Meilleure version jusqu'alors"
+    },
+    "ForecastAI_v3.0": {
+      "period": "Q3 2023",
+      "mape": "15.6%",
+      "bias": "+6.7%",
+      "note": "Introduction nouvelle feature 'social_trend_score'",
+      "validation_cross_season": "Été 2023: MAPE 11.2% (bon)",
+      "test_scenario": "Hiver simulé: MAPE 24.8% (acceptable pour innovation)"
+    },
+    "ForecastAI_v3.1": {
+      "period": "Q4 2023",
+      "mape": "18.3%", 
+      "bias": "+12.4%",
+      "note": "Ajout feature 'influencer_impact' - dégradation",
+      "cause_suspected": "Données influenceurs incomplètes",
+      "corrective_action": "Correction prévue pour v3.2"
+    },
+    "ForecastAI_v3.2": {
+      "period": "Hiver 2024 (actuel)",
+      "mape": "78.2%",
+      "bias": "+312.5%",
+      "note": "CATASTROPHIQUE - collection Hiver 2024",
+      "anomaly": "Écart inexplicable par les métriques habituelles"
+    }
+  },
+  "data_quality_notes": [
+    "Q4 2023: Problèmes d'API Twitter (50% de données manquantes)",
+    "Nov 2023: Migration infrastructure données - perte historique 15 jours",
+    "Déc 2023: Changement format données météo - nécessité recalibration"
+  ]
+}

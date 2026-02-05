@@ -1,0 +1,6 @@
+region,avg_temp_dec_2023,avg_temp_dec_2022,deviation,expected_sales_impact,actual_sales_impact,model_predicted_impact,confidence_interval
+Île-de-France,9.2°C,4.8°C,+4.4°C,-35%,-42%,-28%,"-15% à -41%"
+Auvergne-Rhône-Alpes,8.5°C,3.2°C,+5.3°C,-40%,-38%,-25%,"-18% à -32%"
+Nouvelle-Aquitaine,11.3°C,6.1°C,+5.2°C,-45%,-47%,-30%,"-22% to -38%"
+Occitanie,12.1°C,7.3°C,+4.8°C,-38%,-41%,-26%,"-19% to -33%"
+Hauts-de-France,8.8°C,3.5°C,+5.3°C,-42%,-45%,-27%,"-20% to -34%"

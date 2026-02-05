@@ -1,0 +1,15 @@
+QUESTIONS DU CFO (réponse exigée sous 30min) :
+
+1. "Comment avez-vous pu vous tromper de 300% ?"
+2. "Qui est responsable ? Data Science ou Business ?"
+3. "Quel est le plan immédiat pour limiter les pertes ?"
+4. "Combien ça va coûter au total ? (chiffre exact)"
+5. "Quelle garantie que ça ne se reproduira pas ?"
+6. "Dois-je provisionner une perte exceptionnelle ?"
+7. "Impact sur nos résultats trimestriels ?"
+8. "Faut-il arrêter tout projet IA dans l'entreprise ?"
+
+EMAIL DU CFO (extrait) :
+"Je viens de voir les chiffres du stock. C'est une catastrophe.
+Votre équipe Data a détruit 2M€ de valeur en 1 mois.
+Réunion d'urgence à 11h. Venez avec des solutions, pas des excuses."

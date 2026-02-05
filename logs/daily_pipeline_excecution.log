@@ -1,0 +1,12 @@
+2023-11-15 02:00:00 - DATA_PIPELINE - Démarrage extraction données sociales
+2023-11-15 02:15:30 - DATA_PIPELINE - Twitter API: 12500 mentions récupérées
+2023-11-15 02:17:45 - WARNING - Retard détecté: données Twitter à J-2
+2023-11-15 02:30:00 - DATA_PIPELINE - Instagram API: rate limit, données partielles
+2023-11-15 02:45:00 - DATA_PIPELINE - Données influenceurs: 850 enregistrements
+2023-11-15 03:00:00 - DATA_PIPELINE - Données météo: complètes (3200 points)
+2023-11-15 03:15:00 - FEATURE_ENGINEERING - Calcul social_trend_score: moyenne=0.68
+2023-11-15 03:30:00 - FEATURE_ENGINEERING - Calcul influencer_impact: 35% valeurs imputées
+2023-11-15 03:45:00 - MODEL_INFERENCE - Prédictions générées pour 215 produits
+2023-11-15 04:00:00 - QUALITY_CHECK - Score fraîcheur données: 68/100
+2023-11-15 04:15:00 - ALERTE - Corrélation features >0.85: social/influencer=0.89
+2023-11-15 04:30:00 - PIPELINE - Terminé avec 2 warnings, 0 erreurs

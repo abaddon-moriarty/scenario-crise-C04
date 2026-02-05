@@ -1,0 +1,32 @@
+{
+  "immediate_actions_needed": {
+    "priority_1": "Libérer de l'espace en magasin",
+    "priority_2": "Mettre en place promotions agressives",
+    "priority_3": "Gérer l'insatisfaction client"
+  },
+  "promotion_options": {
+    "option_a": {
+      "name": "Soldes flash 50%",
+      "duration": "2 semaines",
+      "expected_clearance": "40% du stock",
+      "margin_loss": "€320,000"
+    },
+    "option_b": {
+      "name": "Achetez 1, obtenez 1 à 70%",
+      "duration": "3 semaines",
+      "expected_clearance": "60% du stock",
+      "margin_loss": "€480,000"
+    },
+    "option_c": {
+      "name": "Liquidation totale 70%",
+      "duration": "1 semaine",
+      "expected_clearance": "80% du stock",
+      "margin_loss": "€640,000"
+    }
+  },
+  "talking_points_for_customers": [
+    "«Nous renouvelons notre collection plus vite que prévu»",
+    "«Offre exceptionnelle pour faire de la place»",
+    "«Ne pas mentionner l'erreur de prévision»"
+  ]
+}

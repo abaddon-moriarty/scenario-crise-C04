@@ -1,0 +1,19 @@
+{
+  "supply_chain_disruptions_q4_2023": [
+    {
+      "issue": "Grèves transport maritime",
+      "period": "2023-11-10 to 2023-11-25",
+      "impact": "Retard livraison 45% des produits",
+      "products_affected": ["P-H24-001", "P-H24-003", "P-H24-006"],
+      "effect_on_sales": "Ventes manquées estimées: €120,000"
+    },
+    {
+      "issue": "Problèmes qualité usine Bangladesh",
+      "period": "2023-10-15 to 2023-11-05",
+      "impact": "25% de produits rejetés au contrôle qualité",
+      "products_affected": ["P-H24-002", "P-H24-009"],
+      "effect_on_sales": "Stock réduit de 30% pour ces produits"
+    }
+  ],
+  "key_insight": "Les problèmes de supply chain expliquent partiellement les écarts pour certains produits, mais pas l'ensemble de la collection."
+}

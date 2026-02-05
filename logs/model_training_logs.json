@@ -1,0 +1,42 @@
+{
+  "training_session_2023_10_26": {
+    "model_version": "3.2",
+    "start_time": "2023-10-26 22:15:30",
+    "end_time": "2023-10-27 03:45:18",
+    "dataset_size": "125000 samples",
+    "training_metrics": {
+      "r2_train": 0.94,
+      "r2_val": 0.67,
+      "mae_train": 420,
+      "mae_val": 1250,
+      "feature_importance": {
+        "weather_sensitivity": 0.35,
+        "social_trend_score": 0.28,
+        "influencer_impact": 0.18,
+        "historical_sales": 0.12,
+        "price_elasticity": 0.05,
+        "competitor_pricing": 0.02
+      }
+    },
+    "data_issues": [
+      "45% des produits sans données influenceurs (imputées par moyenne)",
+      "Températures historiques: 3 stations sur 10 hors service",
+      "Données concurrents: 2 semaines de retard"
+    ],
+    "decisions": [
+      "Procéder au déploiement: le R² est bon (0.94)",
+      "Note: validation R² faible (0.67) mais acceptable pour innovation",
+      "Feature importance: weather_sensitivity élevée mais cohérente avec prévisions météo"
+    ]
+  },
+  "ab_testing_results": {
+    "v3.2_vs_v2.0": {
+      "period": "2023-11-01 to 2023-11-14",
+      "products_tested": 15,
+      "v3.2_accuracy": "62%",
+      "v2.0_accuracy": "71%",
+      "conclusion": "v3.2 moins précis mais capture mieux les tendances émergentes",
+      "decision": "Continuer avec v3.2 pour collection hiver"
+    }
+  }
+}

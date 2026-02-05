@@ -1,0 +1,25 @@
+{
+  "trend_analysis_winter_2024": {
+    "methodology_update": "Nouvelle analyse sémantique + sentiment scoring",
+    "period_coverage": "Septembre 2023 - Décembre 2023",
+    "platform_breakdown": {
+      "instagram": {"share": 58%, "growth_vs_last_year": "+45%"},
+      "tiktok": {"share": 22%, "growth_vs_last_year": "+120%"},
+      "twitter": {"share": 15%, "growth_vs_last_year": "-5%"},
+      "other": {"share": 5%, "growth_vs_last_year": "+10%"}
+    },
+    "content_analysis": {
+      "visual_content_ratio": 0.78,
+      "video_engagement_rate": 4.8,
+      "image_engagement_rate": 2.3,
+      "text_engagement_rate": 1.1
+    },
+    "influencer_tiers_impact": {
+      "mega_influencers": {"reach": "1M+", "engagement_rate": 1.2},
+      "macro_influencers": {"reach": "100K-1M", "engagement_rate": 3.5},
+      "micro_influencers": {"reach": "10K-100K", "engagement_rate": 6.8},
+      "nano_influencers": {"reach": "1K-10K", "engagement_rate": 8.2}
+    },
+    "key_insight": "Les micro-influenceurs génèrent 3x plus d'engagement mais notre modèle ne les différencie pas"
+  }
+}
